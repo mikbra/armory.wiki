@@ -14,4 +14,11 @@ A set of configurations (environment or setup) under which a component can run. 
 **Checkout**
 
     armory checkout ssh://armory@myserver/remote/dir/dev.armory
+
 Will checkout the dev branch from myserver to the current directory.
+
+**Update/Pull**
+
+    armory pull [-u|--update]
+
+Pull changes to branch (-u|--update will update the branch configuration) and pull any changes to packages.

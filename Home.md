@@ -1,0 +1,10 @@
+#Introduction
+Armory is a deployment tool to distribute binary packages of configurations and binaries to your servers.
+
+##Fundamental concepts
+
+### Repository
+Is a remote or local directory containing multiple components with configurations aligned to a specific branch.
+
+### Branch
+A set of configurations (environment or setup) under which a component can run. Ex. dev versus prod, dev and prod being seperate branches.

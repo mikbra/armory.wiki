@@ -8,3 +8,8 @@ Is a remote or local directory containing multiple components with configuration
 
 ### Branch
 A set of configurations (environment or setup) under which a component can run. Ex. dev versus prod, dev and prod being seperate branches.
+
+#HowTo
+## Checkout a branch
+    armory checkout ssh://armory@myserver/remote/dir/dev.armory
+Will checkout the dev branch from myserver to the current directory.

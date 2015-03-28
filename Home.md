@@ -12,5 +12,6 @@ A set of configurations (environment or setup) under which a component can run. 
 #HowTo
 
 **Checkout**
+
     armory checkout ssh://armory@myserver/remote/dir/dev.armory
 Will checkout the dev branch from myserver to the current directory.
